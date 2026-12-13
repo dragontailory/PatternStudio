@@ -4,7 +4,7 @@
 
 <!-- patternstudio-download -->
 <p align="center">
-  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.1/PatternStudio-0.1.0-alpha.1-windows-x64-setup.exe"><img src="https://img.shields.io/badge/Download-v0.1.0--alpha.1-2f6f5e?style=flat-square&amp;logo=github" alt="Download v0.1.0-alpha.1 for Windows x64"></a>
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.2/PatternStudio-0.1.0-alpha.2-windows-x64-setup.exe"><img src="https://img.shields.io/badge/Download-v0.1.0--alpha.2-2f6f5e?style=flat-square&amp;logo=github" alt="Download v0.1.0-alpha.2 for Windows x64"></a>
 </p>
 <!-- /patternstudio-download -->
 
