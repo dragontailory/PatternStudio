@@ -1,6 +1,6 @@
 ![PatternStudio — From 3D models to sewing patterns](assets/patternstudio.png)
 
-<p align="center"><strong>Alpha testing is Windows x64 only.</strong><br>We plan to expand support to macOS and Linux during beta. iPad is planned for later.</p>
+<p align="center"><strong>Alpha testing is Windows x64 only.</strong><br>I plan to expand support to macOS and Linux during beta. iPad is planned for later.</p>
 
 <!-- patternstudio-download -->
 <p align="center">
