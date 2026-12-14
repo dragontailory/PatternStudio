@@ -4,7 +4,7 @@
 
 <!-- patternstudio-download -->
 <p align="center">
-  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.3/PatternStudio-0.1.0-alpha.3-windows-x64-setup.exe"><img src="https://img.shields.io/badge/Download-v0.1.0--alpha.3-2f6f5e?style=flat-square&amp;logo=github" alt="Download v0.1.0-alpha.3 for Windows x64"></a>
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.4/PatternStudio-0.1.0-alpha.4-windows-x64-setup.exe"><img src="https://img.shields.io/badge/Download-v0.1.0--alpha.4-2f6f5e?style=flat-square&amp;logo=github" alt="Download v0.1.0-alpha.4 for Windows x64"></a>
 </p>
 <!-- /patternstudio-download -->
 
@@ -12,7 +12,7 @@
 
 I started **PatternStudio** as a personal project. I wanted a tool that fit the way I make my own plushies, fursuits and other costumes. Now I’m sharing it to see how it works for other makers.
 
-You can draw seams directly on a 3D model, see how each piece flattens and try different fabrics, colours and fur lengths. You can even check which way the fur will lie before you cut into fabric.
+You can draw seams and marking lines directly on a 3D model, see how each piece flattens and try different fabrics, colours and fur lengths. You can even check which way the fur will lie before you cut into fabric.
 
 > [!IMPORTANT]
 > **This is a public alpha.** Expect rough edges. Work on a copy of your project and check the fit and seam allowances before cutting fabric.
@@ -22,10 +22,10 @@ You can draw seams directly on a 3D model, see how each piece flattens and try d
 1. **Import a model.** OBJ opens directly. For Blender, FBX, GLB, glTF, STL, PLY and USD files, install [Blender](https://www.blender.org/download/) first.
 2. **Check the size.** Compare a measurement you know with the model in Overview.
 3. **Draw your seams.** Start from scratch or reuse existing Blender seams or UV islands. You can edit each part separately while keeping the whole model in view.
-4. **Draw your markings.** Once your seams define the pieces you’ll cut, choose **Seams → Style** to trace stripes, spots or intricate facial markings. Style lines sit on a separate layer, so you can refine the design without splitting the pieces.
+4. **Draw your marking lines.** Once your seams define the pieces you’ll cut, choose **Seams → Marking** to trace stripes, spots or intricate facial details on a separate layer. Close the outline or snap both ends to seams or openings to colour the region separately. The underlying piece stays whole.
 5. **Make a test print.** Print at actual size (100%) and check that the 50 mm scale bar measures exactly 50 mm.
 
-The Windows installer is unsigned, so Windows may show a publisher warning. Open **File → Settings** to check for updates and read release notes.
+The Windows installer is unsigned, so Windows may show a publisher warning. Open the menu beside **PatternStudio** and choose **File → Settings** to check for updates and read release notes.
 
 ## Will PatternStudio be free?
 
