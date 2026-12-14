@@ -33,7 +33,7 @@ The Windows installer is unsigned, so Windows may show a publisher warning. Open
 
 **PatternStudio for Windows will be free.** I plan to add optional donations later for anyone who’d like to support development. You’ll have access to every feature without donating.
 
-I’m still deciding whether to charge for the macOS version.
+I’m still deciding whether to charge for the macOS and iPad versions.
 
 ## Tell me how it went
 
