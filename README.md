@@ -1,6 +1,6 @@
 ![PatternStudio — From 3D models to sewing patterns](assets/patternstudio.png)
 
-<p align="center"><strong>Windows x64</strong> &nbsp;·&nbsp; macOS and Linux will follow &nbsp;·&nbsp; iPad is planned for later</p>
+<p align="center"><strong>Alpha testing is Windows x64 only.</strong><br>We plan to expand support to macOS and Linux during beta. iPad is planned for later.</p>
 
 <!-- patternstudio-download -->
 <p align="center">
@@ -13,6 +13,8 @@
 I started **PatternStudio** as a personal project. I wanted a tool that fit the way I make my own plushies, fursuits and other costumes. Now I’m sharing it to see how it works for other makers.
 
 You can draw seams and marking lines directly on a 3D model, see how each piece flattens and try different fabrics, colours and fur lengths. You can even check which way the fur will lie before you cut into fabric.
+
+Save several designs in one project, then compare them side by side in the **Project Library** on the start screen.
 
 > [!IMPORTANT]
 > **This is a public alpha.** Expect rough edges. Work on a copy of your project and check the fit and seam allowances before cutting fabric.
@@ -29,7 +31,9 @@ The Windows installer is unsigned, so Windows may show a publisher warning. Open
 
 ## Will PatternStudio be free?
 
-I haven’t decided whether to charge for PatternStudio at all. Right now, I’m leaning towards keeping it free, with optional donations to support development. I might offer the macOS and iPad versions as a one-time purchase, but only if I’d happily pay for them myself.
+**PatternStudio for Windows will be free.** I plan to add optional donations later for anyone who’d like to support development. You’ll have access to every feature without donating.
+
+I’m still deciding whether to charge for the macOS version.
 
 ## Tell me how it went
 
