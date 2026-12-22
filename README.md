@@ -40,3 +40,23 @@ I’m still deciding whether to charge for the macOS and iPad versions.
 Use [GitHub Issues](https://github.com/dragontailory/PatternStudio/issues) for bugs, ideas or anything that felt confusing. For a bug, include your PatternStudio version, Windows version, the steps you took and what you expected to happen. A screenshot helps.
 
 Issues are public. Please only share models and screenshots you have permission to post.
+
+## Full disclosure — AI-assisted development
+
+PatternStudio is built entirely with the help of AI.
+
+I have very little background in software development. I'm primarily a user with a clear vision of how I want my software to look, feel and work. Before starting this project with agentic coding, I spent considerable time researching different approaches and talking to developers about how to build a solid foundation that would deliver a fast and responsive experience across all supported platforms.
+
+I see AI as a tool that allows me to turn my ideas and dreams into something real, within a timeframe I could never achieve on my own.
+
+That said, I share many of the concerns people have about how AI is being used today. I dislike low-effort AI-generated content, blatant copying and the lack of care that sometimes comes with it.
+
+I genuinely believe in taking pride in what you create, putting in the time, doing the research, testing thoroughly and continuously improving. That applies equally to creating something with the help of AI.
+
+AI is a tool. A very powerful one. I don't believe it deserves to be demonized. What matters is how we choose to use it.
+
+Every feature, design decision and workflow in PatternStudio is driven by my own vision, hands-on testing and feedback from real users.
+
+I started this project because I wanted a tool like this for myself. Making money from PatternStudio has never been my primary motivation. I'm sharing it with others who might find it useful, enjoy using it and want to help shape what it becomes.
+
+**I hope we can build something great together.**
