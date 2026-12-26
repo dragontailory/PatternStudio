@@ -1,0 +1,19 @@
+name: "Feature request"
+description: "Suggest a new tool or a simpler way to do something in PatternStudio."
+labels: ["Feature request"]
+body:
+  - type: markdown
+    attributes:
+      value: "This issue will be public. Leave out personal details and only share files or screenshots you have permission to post."
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to do?
+      description: Describe what you’re working on and which step is difficult or missing.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would you like it to work?
+      description: If you have an idea, describe it or add a sketch.

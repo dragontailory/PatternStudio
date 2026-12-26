@@ -1,0 +1,19 @@
+name: "Help & installation"
+description: "Ask about installing, updating or using PatternStudio."
+labels: ["Help & installation"]
+body:
+  - type: markdown
+    attributes:
+      value: "This issue will be public. Leave out personal details and only share files or screenshots you have permission to post."
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with?
+      description: Tell me what you’re trying to do and where you got stuck. Include any error message.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: PatternStudio version and operating system
+      description: Include the versions you know. You can leave this blank if you’re unsure.

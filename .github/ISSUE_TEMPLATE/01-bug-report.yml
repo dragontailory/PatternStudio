@@ -1,0 +1,24 @@
+name: "Bug report"
+description: "Report a crash, error or unexpected result in PatternStudio."
+labels: ["Bug report"]
+body:
+  - type: markdown
+    attributes:
+      value: "This issue will be public. Leave out personal details and only share files or screenshots you have permission to post."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: What did you expect to happen, and what happened instead? Include any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I reproduce it?
+      description: If you can, list the steps you took, including the tool or view you were using.
+  - type: input
+    id: versions
+    attributes:
+      label: PatternStudio version and operating system
+      description: Include the versions you know. You can leave this blank if you’re unsure.
