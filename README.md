@@ -1,12 +1,13 @@
 ![PatternStudio — From 3D models to sewing patterns](assets/patternstudio.png)
 
-<p align="center"><strong>Alpha testing is Windows x64 only.</strong><br>I plan to expand support to macOS and Linux during beta. iPad is planned for later.</p>
-
 <!-- patternstudio-download -->
 <p align="center">
-  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.16/PatternStudio-0.1.0-alpha.16-windows-x64-setup.exe"><img src="https://img.shields.io/badge/Download-v0.1.0--alpha.16-2f6f5e?style=flat-square&amp;logo=github" alt="Download v0.1.0-alpha.16 for Windows x64"></a>
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.17/PatternStudio-0.1.0-alpha.17-windows-x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.0--alpha.17-243b44?style=flat&amp;labelColor=087564" width="472" alt="Download v0.1.0-alpha.17 for Windows x64"></a><br>
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.17/PatternStudio-0.1.0-alpha.17-windows-x64-setup.exe">Download the Windows x64 installer (.exe)</a>
 </p>
 <!-- /patternstudio-download -->
+
+<p align="center"><strong>Alpha testing is Windows x64 only.</strong><br>I plan to expand support to macOS and Linux during beta. iPad is planned for later.</p>
 
 <p align="center"><a href="https://github.com/dragontailory/PatternStudio/releases">Release notes</a> &nbsp;·&nbsp; <a href="https://github.com/dragontailory/PatternStudio/issues">Bugs and feedback</a></p>
 
@@ -21,19 +22,27 @@ Save several designs in one project, then compare them side by side in the **Pro
 
 ## Your first pattern
 
-1. **Import a model.** OBJ opens directly. For Blender, FBX, GLB, glTF, STL, PLY and USD files, install [Blender](https://www.blender.org/download/) first.
-2. **Check the size.** Compare a measurement you know with the model in Overview.
-3. **Draw your seams.** Start from scratch or reuse existing Blender seams or UV islands. You can edit each part separately while keeping the whole model in view.
-4. **Draw your marking lines.** Once your seams define the pieces you’ll cut, choose **Seams → Marking** to trace stripes, spots or intricate facial details on a separate layer. Close the outline or snap both ends to seams or openings to colour the region separately. The underlying piece stays whole.
-5. **Make a test print.** Print at actual size (100%) and check that the 50 mm scale bar measures exactly 50 mm.
+Press **Ctrl+K**, search for **first pattern** and choose **Help: Make your first pattern** to follow the steps on screen.
+
+Or open the menu beside **PatternStudio**, choose **Help → Help & How-To…** and select **Make your first pattern** under **Get started**.
+
+1. **Import a model.** On the start screen, choose **Import model**. OBJ, FBX, GLB, glTF, STL, PLY, USD and 3MF open directly. Only `.blend` files need [Blender](https://www.blender.org/download/) installed.
+2. **Check the shape and size.** For a single-object OBJ, choose the file units and construction. Use **Mirror one side** only if you want matching halves. Check the preview and choose **Build fabric layer**. In **Overview**, check a known measurement and resize if needed. Check the fabric against the model in **Surface**.
+3. **Make the base pattern.** In **Seams**, choose **Seam → Line**. For a symmetrical body, check **Centre guide** and use **Split at centre**. Separate the arms, waist and legs. Click to add points, then press **Enter** or choose **Finish** for each seam. Choose **Calculate Pattern** to see the flat pieces.
+4. **Add markings and fur direction.** Use **Seams → Marking** for spots or stripes. Close the outline or snap both ends to seams or openings. The piece stays whole. In **Pattern → Nap**, drag on the fabric to set the fur direction. Start inside a marking to give it its own direction.
+5. **Make a test print.** In **Export → Paper**, choose **Poster** and your paper size. Print **single-sided at Actual Size (100%)** with **Fit to page** off. Check that the scale bar measures 50 mm, then overlap neighbouring sheets so matching crosshairs line up.
 
 The Windows installer is unsigned, so Windows may show a publisher warning. Open the menu beside **PatternStudio** and choose **File → Settings** to check for updates and read release notes.
 
 ## Will PatternStudio be free?
 
-**PatternStudio for Windows will be free.** I plan to add optional donations later for anyone who’d like to support development. You’ll have access to every feature without donating.
+**PatternStudio for Windows will be free to use.** I plan to add optional donations later for anyone who’d like to support development. You’ll have access to every feature without donating.
 
 I’m still deciding whether to charge for the macOS and iPad versions.
+
+**Free to use does not mean open source.** While PatternStudio for Windows will be completely free to use, I’ve decided to keep the source code private during this initial phase of development. I may reconsider open sourcing the project after its first full release, but that decision remains open.
+
+I genuinely value community contributions. Reporting bugs, suggesting features and testing improvements are all meaningful ways to help shape PatternStudio and bring it to the next level together.
 
 ## Tell me how it went
 
