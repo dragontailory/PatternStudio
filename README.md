@@ -2,13 +2,13 @@
 
 <!-- patternstudio-download -->
 <p align="center">
-  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-windows-x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.0--alpha.18-243b44?style=flat&amp;labelColor=087564" width="472" alt="Download v0.1.0-alpha.18 for Windows x64"></a><br>
-  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-windows-x64-setup.exe">Download the Windows x64 installer (.exe)</a>
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-windows-x64-setup.exe"><img src="assets/download-windows.svg" width="472" alt="Download v0.1.0-alpha.18 for Windows x64"></a><br>
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-windows-x64-setup.exe">Download the Windows x64 installer (.exe)</a> · v0.1.0-alpha.18
 </p>
 <p align="center"><strong>PatternStudio is now available for Mac!</strong></p>
 <p align="center">
-  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-macos-arm64.dmg"><img src="https://img.shields.io/badge/Download_for_Mac-v0.1.0--alpha.18-243b44?style=flat&amp;labelColor=087564" width="472" alt="Download v0.1.0-alpha.18 for Mac (Apple silicon)"></a><br>
-  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-macos-arm64.dmg">Download for Mac (.dmg) · Apple silicon, macOS 14 or later</a>
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-macos-arm64.dmg"><img src="assets/download-mac.svg" width="472" alt="Download v0.1.0-alpha.18 for Mac (Apple silicon)"></a><br>
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-macos-arm64.dmg">Download for Mac (.dmg) · Apple silicon, macOS 14 or later</a> · v0.1.0-alpha.18
 </p>
 <!-- /patternstudio-download -->
 
