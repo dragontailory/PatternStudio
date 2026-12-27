@@ -2,12 +2,35 @@
 
 <!-- patternstudio-download -->
 <p align="center">
-  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.17/PatternStudio-0.1.0-alpha.17-windows-x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.0--alpha.17-243b44?style=flat&amp;labelColor=087564" width="472" alt="Download v0.1.0-alpha.17 for Windows x64"></a><br>
-  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.17/PatternStudio-0.1.0-alpha.17-windows-x64-setup.exe">Download the Windows x64 installer (.exe)</a>
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-windows-x64-setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-v0.1.0--alpha.18-243b44?style=flat&amp;labelColor=087564" width="472" alt="Download v0.1.0-alpha.18 for Windows x64"></a><br>
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-windows-x64-setup.exe">Download the Windows x64 installer (.exe)</a>
+</p>
+<p align="center"><strong>PatternStudio is now available for Mac!</strong></p>
+<p align="center">
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-macos-arm64.dmg"><img src="https://img.shields.io/badge/Download_for_Mac-v0.1.0--alpha.18-243b44?style=flat&amp;labelColor=087564" width="472" alt="Download v0.1.0-alpha.18 for Mac (Apple silicon)"></a><br>
+  <a href="https://github.com/dragontailory/PatternStudio/releases/download/v0.1.0-alpha.18/PatternStudio-0.1.0-alpha.18-macos-arm64.dmg">Download for Mac (.dmg) · Apple silicon, macOS 14 or later</a>
 </p>
 <!-- /patternstudio-download -->
 
-<p align="center"><strong>Alpha testing is Windows x64 only.</strong><br>I plan to expand support to macOS and Linux during beta. iPad is planned for later.</p>
+<details>
+<summary>Installing on Mac for the first time</summary>
+
+1. Choose **Download for Mac** and open the **.dmg** file.
+2. Drag **PatternStudio** onto the **Applications** folder in the window that opens. Wait for the copy to finish.
+3. Eject the **PatternStudio** disk image in Finder.
+4. Open **Finder → Applications** and double-click **PatternStudio**.
+
+The Mac ZIP is for the in-app updater. You only need the DMG for a first install.
+
+This alpha has no Apple Developer ID signature or notarization. If macOS can’t verify the developer and you trust the official download, go to **System Settings → Privacy & Security → Open Anyway**, then confirm. A managed Mac may restrict this option.
+
+If macOS reports malware or damage, stop and [report the problem](https://github.com/dragontailory/PatternStudio/issues). [Apple’s first-launch guidance](https://support.apple.com/en-us/102445)
+
+For future updates, open **Settings → Check for updates**. Choose **Download** if prompted, save your work and select **Restart to update**.
+
+</details>
+
+Linux is planned for beta. iPad is planned for later.
 
 <p align="center"><a href="https://github.com/dragontailory/PatternStudio/releases">Release notes</a> &nbsp;·&nbsp; <a href="https://github.com/dragontailory/PatternStudio/issues">Bugs and feedback</a></p>
 
@@ -22,7 +45,7 @@ Save several designs in one project, then compare them side by side in the **Pro
 
 ## Your first pattern
 
-Press **Ctrl+K**, search for **first pattern** and choose **Help: Make your first pattern** to follow the steps on screen.
+Press **Ctrl+K** on Windows or **Cmd+K** on Mac, search for **first pattern** and choose **Help: Make your first pattern** to follow the steps on screen.
 
 Or open the menu beside **PatternStudio**, choose **Help → Help & How-To…** and select **Make your first pattern** under **Get started**.
 
@@ -46,7 +69,7 @@ I genuinely value community contributions. Reporting bugs, suggesting features a
 
 ## Tell me how it went
 
-Use [GitHub Issues](https://github.com/dragontailory/PatternStudio/issues) for bugs, ideas or anything that felt confusing. For a bug, include your PatternStudio version, Windows version, the steps you took and what you expected to happen. A screenshot helps.
+Use [GitHub Issues](https://github.com/dragontailory/PatternStudio/issues) for bugs, ideas or anything that felt confusing. For a bug, include your PatternStudio version, Windows or macOS version, the steps you took and what you expected to happen. A screenshot helps.
 
 Issues are public. Please only share models and screenshots you have permission to post.
 
